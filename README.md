@@ -8,7 +8,7 @@ páginas escritas por autores diferentes.
 > **Projeto acadêmico:** desenvolvido como projeto de portfólio da minha
 > Pós-graduação em Automação Inteligente: RPA, IA e Hiperautomação (PUC
 > Minas), com foco em **IA generativa** aplicada à **automação de
-> processos** — ligado à minha transição de carreira para IA/Dados.
+> processos**.
 >
 > **Contexto de origem:** inspirado no trabalho da equipe de documentação
 > de um ERP (aqui referido como **NovaTech ERP**, nome fictício — a lógica
