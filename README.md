@@ -5,11 +5,14 @@ Prompt estruturado que transforma o contexto de uma tela de sistema (ERP)
 para publicação na central de ajuda, com SEO e estrutura consistente entre
 páginas escritas por autores diferentes.
 
-> **Contexto:** desenvolvido para a equipe de documentação de um ERP (aqui
-> referido como **NovaTech ERP**, nome fictício — a lógica de negócio é a
-> real, usada em produção). Projeto de portfólio da minha Pós-graduação em
-> Automação Inteligente: RPA, IA e Hiperautomação (PUC Minas), ligado à
-> minha transição de carreira para IA/Dados.
+> **Projeto acadêmico:** desenvolvido como projeto de portfólio da minha
+> Pós-graduação em Automação Inteligente: RPA, IA e Hiperautomação (PUC
+> Minas), com foco em **IA generativa** aplicada à **automação de
+> processos** — ligado à minha transição de carreira para IA/Dados.
+>
+> **Contexto de origem:** inspirado no trabalho da equipe de documentação
+> de um ERP (aqui referido como **NovaTech ERP**, nome fictício — a lógica
+> de negócio é a real, usada em produção).
 
 ## Problema
 
