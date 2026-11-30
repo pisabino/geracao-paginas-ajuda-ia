@@ -13,14 +13,20 @@ páginas escritas por autores diferentes.
 
 ## Problema
 
-Artigos de ajuda escritos manualmente por analistas diferentes saíam com
-estrutura, tom e nível de detalhe inconsistentes — dificultando a leitura
-do cliente e a manutenção/SEO da central de ajuda ao longo do tempo.
+Times de documentação técnica normalmente têm mais de um autor escrevendo
+artigos de ajuda ao longo do tempo. Sem um padrão explícito, cada artigo
+acaba com estrutura, tom e nível de detalhe diferentes — o que dificulta a
+leitura do cliente, exige revisão editorial manual antes de publicar e gera
+retrabalho de SEO (metadescrição, hierarquia de títulos) artigo por artigo.
+Isso se agrava quando a central de ajuda cresce e precisa ser mantida por
+tempo indeterminado por pessoas diferentes.
 
 ## Solução
 
 Um prompt único que, a partir do conteúdo de uma tela do sistema, gera a
-página de ajuda já na estrutura padrão:
+página de ajuda já na estrutura padrão — eliminando a etapa manual de
+formatação/padronização e deixando o autor livre para focar no conteúdo
+técnico em si:
 
 - **Extração seletiva de contexto** — filtra ruído de navegação (menus,
   cabeçalhos, rodapés) e usa só os dados funcionais da tela.
@@ -31,6 +37,31 @@ página de ajuda já na estrutura padrão:
   índice interno ("Esta página mostra:"), desenvolvimento por tópico,
   "Veja também" e metadescrição de 120–160 caracteres para SEO.
 
+## Fluxo de geração
+
+```mermaid
+flowchart TD
+    A["Fonte: print / HTML / texto copiado da tela do ERP"] --> B["Filtrar ruído de navegação
+    (menus, cabeçalhos, rodapés)"]
+    B --> C["Extrair dados funcionais
+    (campos, botões, caminhos de navegação)"]
+    C --> D["Estruturar seções obrigatórias
+    (Título+slug, Introdução, Índice, Desenvolvimento)"]
+    D --> E{"Há tópico ou artigo
+    relacionado conhecido?"}
+    E -->|Sim| F["Incluir seção 'Veja também'"]
+    E -->|Não| G["Omitir 'Veja também'"]
+    F --> H["Gerar metadescrição SEO
+    (120-160 caracteres)"]
+    G --> H
+    H --> I["Página de ajuda publicada"]
+```
+
+## Exemplo
+
+*(pendente — será adicionado um caso real de uso, sanitizado, do time de
+documentação em que trabalho)*
+
 ## Estrutura
 
 ```
@@ -40,8 +71,12 @@ prompt/diretrizes-paginas-ajuda.md → prompt completo, sanitizado
 ## Resultado
 
 - Padronização de estrutura, tom e formatação entre páginas de ajuda
-  escritas por autores diferentes.
-- Metadescrição gerada por padrão, reduzindo retrabalho de SEO manual.
+  escritas por autores diferentes, sem depender de revisão manual artigo a
+  artigo para aplicar o padrão.
+- Metadescrição gerada por padrão, eliminando a etapa manual de SEO por
+  artigo.
+- Reduz a curva de entrada para novos autores no time de documentação —
+  o padrão fica explícito no prompt, não depende de memória/costume.
 
 ## Stack
 
