@@ -91,7 +91,14 @@ flowchart TD
   aprovados sem intervenção manual, e que pedidos acima continuam na fila
   de aprovação normal.
 
-**Saída gerada pelo prompt:**
+**Saída gerada pelo prompt (mockup visual):**
+
+![Mockup da página de ajuda gerada](docs/mockup-pagina-ajuda.png)
+
+HTML fonte do mockup: [`exemplos/mockup-pagina-ajuda.html`](exemplos/mockup-pagina-ajuda.html)
+(layout ilustrativo inspirado em central de ajuda WordPress, sem dados reais).
+
+**Saída em texto (mesmo conteúdo, formato Markdown):**
 
 > **Configuração de aprovação automática de pedidos por faixa de valor**
 > `slug: aprovacao-automatica-pedidos-faixa-valor`
@@ -137,7 +144,9 @@ usuário final precisa reproduzir na tela.
 ## Estrutura
 
 ```
-prompt/diretrizes-paginas-ajuda.md → prompt completo, sanitizado
+prompt/diretrizes-paginas-ajuda.md       → prompt completo, sanitizado
+exemplos/mockup-pagina-ajuda.html        → mockup HTML do exemplo (fictício)
+docs/mockup-pagina-ajuda.png             → screenshot do mockup
 ```
 
 ## Resultado
